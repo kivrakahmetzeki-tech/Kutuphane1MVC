@@ -1,0 +1,28 @@
+﻿@model List<Ogrenci>
+
+<div class="container mt-4">
+    <h2 class="mb-4">Öğrenci Listesi</h2>
+    
+    <div class="mb-3">
+        <a class="btn btn-primary" href="Ogrenciler/Ekle">Yeni Öğrenci Ekle</a>
+    </div>
+    
+    <div class="row">
+        @foreach (var ogrenci in Model)
+        {
+            <div class="col-md-4 mb-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">@ogrenci.Ad @ogrenci.Soyad</h5>
+                        <p class="card-text">
+                            <strong>ID:</strong> @ogrenci.Id<br />
+                            <strong>Sınıf:</strong> @ogrenci.Sinif<br />
+                            <strong>Yaş:</strong> @ogrenci.Yas
+                        </p>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+    
+</div>
